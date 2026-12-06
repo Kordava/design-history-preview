@@ -1,0 +1,6 @@
+revision	action	reason
+D1	keep	dependency of a pinned revision
+D2	keep	dependency of a pinned revision
+D3	keep	pinned
+Sketch1	candidate	no pinned revision depends on it
+Sketch2	candidate	no pinned revision depends on it

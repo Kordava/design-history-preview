@@ -1,0 +1,7 @@
+[
+  {"id": "D1", "parents": [], "pinned": false},
+  {"id": "D2", "parents": ["D1"], "pinned": false},
+  {"id": "D3", "parents": ["D2"], "pinned": true},
+  {"id": "Sketch1", "parents": [], "pinned": false},
+  {"id": "Sketch2", "parents": ["Sketch1"], "pinned": false}
+]
